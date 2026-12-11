@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Job Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container dashboard">
+        <h1>AI Job Recommendation System</h1>
+
+        <p>Welcome, {{ user.name }}!</p>
+
+        <a href="{{ url_for('logout') }}">Logout</a>
+
+        <hr>
+
+        <h2>Find Your Best Jobs</h2>
+
+        <form method="POST">
+            <label>Your Skills</label>
+            <textarea name="skills" placeholder="Example: Python, SQL, Excel, Machine Learning" required>{{ user.skills or '' }}</textarea>
+
+            <label>Preferred Location</label>
+            <input type="text" name="location" placeholder="Example: Hyderabad" value="{{ user.location or '' }}">
+
+            <button type="submit">Get Recommendations</button>
+        </form>
+
+        <hr>
+
+        <h2>Recommended Jobs</h2>
+
+        {% if jobs %}
+            {% for job in jobs %}
+                <div class="job-card">
+                    <h3>{{ job.title }}</h3>
+                    <p><strong>Company:</strong> {{ job.company }}</p>
+                    <p><strong>Location:</strong> {{ job.location }}</p>
+                    <p><strong>Required Skills:</strong> {{ job.skills }}</p>
+                    <p>{{ job.description }}</p>
+                    <p><strong>Match Score:</strong> {{ job.match }}%</p>
+                    <a href="{{ job.apply_link }}" target="_blank" rel="noopener noreferrer">Apply for Job</a>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>No recommendations yet. Enter your skills and click Get Recommendations.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

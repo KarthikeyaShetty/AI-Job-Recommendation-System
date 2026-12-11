@@ -1,0 +1,9 @@
+title,company,location,skills,description,apply_link
+Data Analyst,ABC Technologies,Hyderabad,"Python SQL Excel Power BI","Analyze business data and create reports","https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst"
+Python Developer,Tech Solutions,Hyderabad,"Python Flask Django SQL API","Develop Python applications and backend APIs","https://www.linkedin.com/jobs/search/?keywords=Python%20Developer"
+Machine Learning Intern,AI Labs,Bangalore,"Python Machine Learning Scikit-learn Statistics","Build machine learning models","https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Intern"
+Web Developer,Digital Systems,Hyderabad,"HTML CSS JavaScript Python Flask","Develop responsive websites","https://www.linkedin.com/jobs/search/?keywords=Web%20Developer"
+Data Scientist,Future AI,Bangalore,"Python SQL Machine Learning Deep Learning","Build predictive models","https://www.linkedin.com/jobs/search/?keywords=Data%20Scientist"
+Java Developer,Code World,Chennai,"Java Spring Boot SQL OOP","Develop Java applications","https://www.linkedin.com/jobs/search/?keywords=Java%20Developer"
+Business Analyst,Global Tech,Hyderabad,"Excel SQL Power BI Communication Analytics","Analyze business requirements","https://www.linkedin.com/jobs/search/?keywords=Business%20Analyst"
+SQL Developer,Data Systems,Pune,"SQL MySQL Database Python","Design and manage database queries","https://www.linkedin.com/jobs/search/?keywords=SQL%20Developer"

@@ -1,0 +1,120 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard {
+    max-width: 900px;
+}
+
+h1 {
+    color: #2563eb;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #334155;
+}
+
+h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+label {
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.job-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 10px;
+}
+
+.job-card a {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.message {
+    background: #eff6ff;
+    padding: 10px;
+    border-radius: 6px;
+    color: #1d4ed8;
+}
+
+hr {
+    margin: 25px 0;
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+}
